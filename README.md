@@ -1,3 +1,3 @@
-# Rubik's Cube solver
+# Rubik's Cube Solver
 
-Deterministic, bounded two-phase search for make.fun's Rubik's Cube bounty.
+Solver implementation for make.fun's Rubik's Cube bounty, using the provided cube model and two-phase IDA* search.
